@@ -1,26 +1,5 @@
 #Compile
-###Dependency of header files
-Whenever you edit header files like `config.h`, `macro.h`, `logger.h` which don't have any cpp files, you must recompile the entire project.
 
-*Anyway, I'm working on it* - for now, I hard coded header dependency in Makefile, 
-
-for example, in `src/node/Makefile`
-~~~makefile
-  1 OBJECTS=branch.o \
-  2         node.o \
-  3         g_node.o
-  4
-  5 INC=-I. -I../.
-  6
-  7 all: $(OBJECTS)
-  8
-  9 %.o: %.cpp %.h ../common/config.h
- 10   $(NVCC) -x cu $(NVCCFLAGS) $(INC) -dc $< -o $@
- 11
- 12 clean:
- 13   rm -f *.o
-~~~
- 
 ###GPU Scheme Compile Option
 
   Options       | Supports
