@@ -13,6 +13,6 @@ Read more in [Nvidia](http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/inde
 
 #Naming
 ###Transformed data structures (Structure of Arrays)
-In order to improve the performance in terms of global memory access, node structures should be transformed in SOA(Structure of Arrays) fashion.
+In order to improve the performance in terms of global memory access, node structures should be transformed in SOA(Structure of Arrays) manner.
 
-In this project, we call that transformed nodes as *"Transformed_Node"* or *"T_Node"* or *"G_Node(GPU_Node)"*
+In this project, we call that transformed nodes as *"Node_SOA"*
