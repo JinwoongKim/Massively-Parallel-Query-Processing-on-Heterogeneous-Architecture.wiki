@@ -1,6 +1,6 @@
-###Need to know
+###Get Ready
 
-* You must real this page before getting into this project.
+* You must read this page before getting into this project.
 
 ###Performance Evaluation
 
