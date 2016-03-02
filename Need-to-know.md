@@ -1,8 +1,8 @@
-#Compile
+#Compile Flags
 
 ###GPU Scheme Compile Option
 
-  Options       | Supports
+  Option        | Support
 --------------- | ---------------------------------------------
           sm_20 | Basic features + Fermi support
 sm_30 and sm_32 | + Kepler support + Unified memory programming
