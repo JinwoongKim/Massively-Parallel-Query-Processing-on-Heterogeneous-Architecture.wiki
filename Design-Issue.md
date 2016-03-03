@@ -1,0 +1,1 @@
+write down some design issues
