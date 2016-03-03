@@ -1,6 +1,6 @@
 ##Dec 22nd, 2015
 
-###Hybrid Trees
+###MPHR Trees
 
 * Number of data : 32m
 
@@ -15,7 +15,7 @@ Sorting |Bottom-up Construction
 
 ##Mar 2nd, 2016
 
-###Hybrid Trees
+###MPHR Trees
 
 * Number of data : 32m
 
