@@ -1,4 +1,4 @@
-##Dec. 22nd, 2015
+##Dec 22nd, 2015
 
 ###Hybrid Trees
 
@@ -13,7 +13,7 @@ Sorting |Bottom-up Construction
   2.5s  |   0.07s
 
 
-##Mar. 2nd, 2016
+##Mar 2nd, 2016
 
 ###Hybrid Trees
 
