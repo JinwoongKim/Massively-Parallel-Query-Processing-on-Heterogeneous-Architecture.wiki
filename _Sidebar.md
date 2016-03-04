@@ -5,6 +5,6 @@
 * [Design Issue](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issue)
 
 ### Performance Evaluation
-* [DataSet information](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/DataSet-Information)
+* [DataSet](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/DataSet)
 
 * [Experiment Results](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Experiment-Results)
