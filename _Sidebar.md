@@ -1,8 +1,10 @@
-### Development
+### Development Notes
 
 * [Get Ready](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Get-Ready)
 
 * [Design Issue](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issue)
 
-### Development
-* [Performance Evaluation](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Performance-Evaluation)
+### Performance Evaluation
+* [DataSet information](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Performance-Evaluation)
+
+* [Experiment Result](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Performance-Evaluation)
