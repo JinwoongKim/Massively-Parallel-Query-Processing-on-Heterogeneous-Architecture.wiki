@@ -1,2 +1,24 @@
 ## Real data set
-### NOAA
+### NOAA dataset
+
+In this project, we use _**NOAA**_ dataset for real dataset evaluation, which is downloaded from [NOAA (National Oceanic and Atmospheric Administration)](http://www.noaa.gov). Since dataset has many attributes, we reduce and convert some attributes.
+
+After tuning the dataset, the dataset consists of time, latitude, and longitude. The below table shows the range of each dimension.
+
+Dimension | Range
+----------|------------------------
+Time      | 0.000001   ~ 0.113025
+Latitude  | 0.000000   ~ 0.180000
+Longitude | 0.000000   ~ 0.360000 
+
+
+However, **Time** has the different _Max Range_ depends on the data size. The following table shows such information.
+
+Indexed data size | Max Range
+------------------|------------
+1,000,000         | 0.002522
+2,000,000         | 0.011917
+4,000,000         | 0.031116
+8,000,000         | 0.061605
+>= 16,000,000     | 0.113025
+
