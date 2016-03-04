@@ -7,4 +7,4 @@
 ### Performance Evaluation
 * [DataSet information](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Performance-Evaluation)
 
-* [Experiment Result](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Performance-Evaluation)
+* [Experiment Results](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Experiment Results)
