@@ -1,7 +1,7 @@
 ## Real data set
 ### NOAA dataset
 
-In this project, we use _**NOAA**_ dataset for real dataset evaluation, which is downloaded from [NOAA (National Oceanic and Atmospheric Administration)](http://www.noaa.gov). Since dataset has many attributes, we reduce and convert some attributes.
+In this project, _**NOAA**_ dataset has been used for real dataset evaluation, which is downloaded from [NOAA (National Oceanic and Atmospheric Administration)](http://www.noaa.gov). Since dataset has many attributes, we reduce and convert some attributes.
 
 After tuning the dataset, the dataset consists of time, latitude, and longitude. The below table shows the range of each dimension.
 
