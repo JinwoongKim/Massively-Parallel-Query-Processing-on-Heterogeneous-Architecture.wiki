@@ -9,3 +9,5 @@ In this project, we call that transformed nodes as *"Node_SOA"*
 Parent nodes don't have pointers to access their children. Instead of pointers, they have child offset to access their child.
 
 Main reason for using offset is node moving overhead between *Host* and *Device*. Whenever we move the node btw *Host* and *Device*, we must reset the child pointer with target memory address. Of course, it can be performed in parallel on the GPU, but it's meaningless.
+
+Another issue regarding a child pointer is that leaf node's child offset is set for it's parent node.
