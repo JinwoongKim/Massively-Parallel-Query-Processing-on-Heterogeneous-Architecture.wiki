@@ -1,10 +1,10 @@
-#Naming
+##Naming
 ###Transformed data structures (Structure of Arrays)
 In order to improve the performance in terms of global memory access, node structures should be transformed in SOA(Structure of Arrays) manner.
 
 In this project, we call that transformed nodes as *"Node_SOA"*
 
-#Child Pointers in *"Node"* structure
+##Child Pointers in *"Node"* structure
 ###Use offset instead of pointers
 Parent nodes don't have pointers to access their children. Instead of pointers, they have child offset to access their child.
 
