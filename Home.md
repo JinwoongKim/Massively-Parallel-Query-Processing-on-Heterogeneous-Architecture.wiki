@@ -1,1 +1,1 @@
-This project is .
+This is the project for multi-dimensional indexing on the GPU.
