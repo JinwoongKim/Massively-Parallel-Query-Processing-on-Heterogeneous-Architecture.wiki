@@ -2,7 +2,7 @@
 
 * [Get Ready](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Get-Ready)
 
-* [Design Issues](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issues)
+* [Design Issues](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issue)
 
 ### Performance Evaluation
 * [DataSet](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/DataSet)
