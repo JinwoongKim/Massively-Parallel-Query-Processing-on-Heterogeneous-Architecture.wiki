@@ -7,4 +7,5 @@
 Traverse internal nodes on CPU. Scanning leaf nodes on the GPU in parallel.
 
 ...
+chunk size is multiple of # of degrees ( threads)
 
