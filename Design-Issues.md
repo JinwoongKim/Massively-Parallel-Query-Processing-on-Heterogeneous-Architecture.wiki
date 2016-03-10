@@ -1,5 +1,5 @@
 ##Naming
-###Transformed data structures (Structure of Arrays)
+###Use transformed data structures "SOA" (Structure of Arrays)
 In order to improve the performance in terms of global memory access, node structures should be transformed in SOA(Structure of Arrays) manner.
 
 In this project, we call that transformed nodes as *"Node_SOA"*
