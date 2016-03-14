@@ -56,4 +56,4 @@ Selection Ratio(%) |  40m   |
 
 ## Synthetic data set
 #### Generate random numbers
-In this project, we generate random floats with the program(`generator/cuRAND.cu`) which uses the host cuRAND API.
+Since it's tricky to find a large scale real dataset, we generate random floats using cuRAND program(`generator/cuRAND.cu`) for large scale and high dimension dataset evaluations. 
