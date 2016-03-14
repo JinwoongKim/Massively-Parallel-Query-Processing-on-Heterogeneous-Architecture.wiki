@@ -53,3 +53,7 @@ Selection Ratio(%) |  40m   |
 10                 |  0.44  |
 15                 |  0.505 |
 20                 |  0.555 |
+
+## Synthetic data set
+#### Generate random numbers
+In this project, we generate random floats with the program(`generator/cuRAND.cu`) which uses the host cuRAND API.
