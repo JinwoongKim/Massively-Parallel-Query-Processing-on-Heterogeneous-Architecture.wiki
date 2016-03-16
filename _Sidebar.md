@@ -4,6 +4,7 @@
 * [Design Issues](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issues)
 
 ### Indexing Scheme
+* [MPHR-trees](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/mphr-trees)
 * [Hybrid Indexing](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Hybrid-Indexing-for-Big-data)
 
 ### Performance Evaluation
