@@ -25,7 +25,9 @@ how many levels will be scanned by GPU?
 #### How to cluster the data ?? hilbert? k-means?
 
 
-#### How to cluster the data ?? hilbert? k-means?
+#### How to enable hybrid indexing to execute multiple queries
+
+
 ### Evaluations
 In evaluations, write down the copy and host-device calling overhead
 #### Compare the performance with CPU version or GPU version which incurs copy overhead.
