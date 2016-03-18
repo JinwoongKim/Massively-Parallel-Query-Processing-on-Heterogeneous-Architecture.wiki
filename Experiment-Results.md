@@ -26,3 +26,17 @@ Sorting |Bottom-up Construction
 Sorting |Bottom-up Construction
 ------- | -------------
   2.2s  |   0.07s
+
+##Mar 18th, 2016
+
+###Sorting Time on CPU
+
+* Number of data : 200m
+
+* Number of dimensions : 3
+
+* DataSet : `/home/jwkim/dataFiles/input/synthetic/synthetic_200m_3d_data.bin`
+
+Sorting |Bottom-up Construction
+------- | -------------
+  246.8s  |   ?
