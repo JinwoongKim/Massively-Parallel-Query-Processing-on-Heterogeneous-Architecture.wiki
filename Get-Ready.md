@@ -1,5 +1,5 @@
 ##Need to Know(Skill requirements)
-Understanding C/C++ and CUDA languages are required to read this project. Although I tried to leave comments as much as possible for readers who have interested in this project, knowledge about those languages leads you to better understanding.
+Understanding _**C/C++**_ and _**CUDA**_ languages are required to read this project. Although I tried to leave comments as much as possible for readers who have interested in this project, knowledge about those languages leads you to better understanding.
 
 
 ##Compile Flags
