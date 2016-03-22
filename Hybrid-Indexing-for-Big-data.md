@@ -1,0 +1,1 @@
+Chunk size should be flexible(changed frequently) depending on both host and device system properties
