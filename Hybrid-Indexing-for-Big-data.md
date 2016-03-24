@@ -16,6 +16,10 @@ Imagine you have unlimited GPU memory space.
 ###Hybrid Indexing
 The main idea is that ...
 
+####Construction
+1. Top-down construction
+We no long need to build an index bottom-up...
+
 ####Optimization
 Chunk size should be flexible(changed frequently) depending on both host and device system properties
 
