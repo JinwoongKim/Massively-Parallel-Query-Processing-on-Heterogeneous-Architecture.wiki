@@ -21,12 +21,21 @@ The main idea is that ...
 We no long need to build an index bottom-up...
 
 ####Optimization
+There potentially exist many optimization techniques which can improve our hybrid indexing scheme.
+
+#####Flexible Chunk Size
 Chunk size should be flexible(changed frequently) depending on both host and device system properties
 
-Evict policy ??
-자주 엑세스 되는 애들은 쥐피유에 머무르게?(hash function)
+#####Use a part of GPU memory as a cache
+We might have to prevent some data from evicting to get more cache hit ratio.(Hash function)
+
+#####How many levels will be being scanned on the GPU?(Moved from issue#8 by Jinwoong)
+Actually, it depends on the performance gap between CPU and the GPU.
+
+<img width="648" alt="screen shot 2015-12-21 at 10 36 55" src="https://cloud.githubusercontent.com/assets/12505517/11938298/cd0a7d48-a7ce-11e5-9781-db3371210042.png">
+
+Option 1 is scanning last level only. However, If CPU shows poor performance, GPU can scan the last two level.
 
 ###Evaluation
 To test memcpy overhead, query가 무조건 gpu에 있는 데이터를 엑세스하게 하면 baseline
 Skewed dist이 uniform이랑 시간이 비슷하면 오버헤드 가 적다
-
