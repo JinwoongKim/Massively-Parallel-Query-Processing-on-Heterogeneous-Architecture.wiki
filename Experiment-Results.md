@@ -40,3 +40,10 @@ Sorting |Bottom-up Construction
 Sorting |Bottom-up Construction
 ------- | -------------
   246.8s  |   ?
+
+##APr 19th, 2016
+
+### Performance Analysis of The Prototype of Hybrid Indexing
+....
+Copying overhead -> Can be removed.
+,,
