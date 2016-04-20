@@ -44,6 +44,18 @@ Sorting |Bottom-up Construction
 ##APr 19th, 2016
 
 ### Performance Analysis of The Prototype of Hybrid Indexing
-....
-Copying overhead -> Can be removed.
-,,
+* Number of data : 16m
+
+* Number of dimensions : 3
+
+* DataSet : `/home/jwkim/dataFiles/input/synthetic/synthetic_200m_3d_data.bin`
+
+   CPU  |  CPU + GPU | CPU + GPU + Memcpy
+------- | -----------|-------------------
+  13ms  |   19ms     |  65m
+
+With the same dataset configuration, MPHR shows 2~3ms execution time.
+
+In a manner of a speaking, the performance will be improved since the memcpy overhead can be eliminated easily.
+
+But still, more optimizations are needed.
