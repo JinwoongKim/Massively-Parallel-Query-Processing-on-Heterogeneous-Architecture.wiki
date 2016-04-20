@@ -41,7 +41,7 @@ Sorting |Bottom-up Construction
 ------- | -------------
   246.8s  |   ?
 
-##APr 19th, 2016
+##APr 20th, 2016
 
 ### Performance Analysis of The Prototype of Hybrid Indexing
 * Number of data : 16m
