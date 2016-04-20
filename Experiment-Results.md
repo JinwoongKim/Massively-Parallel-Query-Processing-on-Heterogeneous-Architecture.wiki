@@ -60,4 +60,4 @@ In a manner of a speaking, the performance will be improved since the memcpy ove
 
 But still, more optimizations are needed.
 
-After optimizing memcpy, it becomes 21ms in 142nd commit
+After optimizing memcpy(142nd commit), it shows 21ms
