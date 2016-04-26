@@ -23,7 +23,7 @@
 ### Performance Results
 #### Execution Time
 
-* () : Chunk size
+* (#), # is Chunk size
 
 Async  | MPHR   |  Hybrid(128) | Hybrid(16) | Hybrid(8)| Hybrid(4)| Hybrid(2)
 -------|------- | -------------|------------|----------|----------|-------------
