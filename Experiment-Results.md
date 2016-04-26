@@ -25,7 +25,7 @@
 
 * C : Chunk size
 
-Async | MPHR  |  Hybrid(C: 128) | Hybrid(C: 16)    | Hybrid(C: 8)| Hybrid(C: 4)| Hybrid(C: 2)
+Async | MPHR  |  Hybrid  (C: 128) | Hybrid(C: 16)    | Hybrid(C: 8)| Hybrid(C: 4)| Hybrid(C: 2)
 ------|------ | ----------------|------------------|-------------|-------------|-------------
    O  |       |   484.3ms       |  128.3ms         | 95.0ms      | 85.6ms      | 92.7ms
    X  | 246.6ms |   520.0ms       |  178.6ms         | 153.9ms     | 160.7ms     | 190.2ms
