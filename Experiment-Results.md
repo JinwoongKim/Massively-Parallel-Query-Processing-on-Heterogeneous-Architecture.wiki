@@ -9,6 +9,8 @@
 
 * Number of queries : 1000
 
+* selection ratio : 0.000089% _(NOTE : Total Hit count is 89091)_
+
 * QuerySet : ` /home/jwkim/dataFiles/query/real/real_dim_query.3.bin.0.01s.40m` _(NOTE : the query set for synthetic dataset has not been generated yet, the query set for NOAA has been used for this evaluation.)_
 
 
@@ -23,16 +25,24 @@
 
 * C : Chunk size
 
-   MPHR  |  Hybrid(C : 128) | Hybrid(C : 16)
--------- | -----------------|-------------------
-  246.6ms|   484.3ms        |  128.3ms
+Async |   MPHR  |  Hybrid(C: 128) | Hybrid(C: 16)    | Hybrid(C: 8)| Hybrid(C: 4)| Hybrid(C: 2)
+------|-------- | ----------------|------------------|-------------|-------------|-------------
+      |246.6ms  |   484.3ms       |  128.3ms         | 95.0ms      | 85.6ms      | 92.7ms
+Without Async|  |   520.0ms       |  178.6ms         | 153.9ms     | 160.7ms     | 190.2ms
 
 #### Number of visited Nodes
 
-Device|   MPHR  |  Hybrid(C : 128) | Hybrid(C : 16)
------|--------- | -----------------|-------------------
-CPU  | 0        |   18,641          |  35,814
-GPU  |  29,174   |  195,328          |  37,792
+Device|   MPHR  |  Hybrid(C: 128)  | Hybrid(C: 16)  | Hybrid(C: 8) | Hybrid(C: 4) | Hybrid(C: 2)
+-----|--------- | -----------------|----------------|--------------|--------------|--------------
+CPU  | 0        |   18,641         |  35,814        | 45,850       | 73,930       |   153,713
+GPU  |  29,174  |  195,328         |  37,792        | 22,944       | 16,496       |    13,350
+
+#### Findings
+*Async 때문에 성능 향상이 있다 그런데 chunk size가 128일때보다 chunk size가 16일때 성능 향상이 더 많은데 그 이유는, chunk size가 128일때는 CPU 방문 노드와, GPU 방문 노드 수 차이가 많이나서 상대적으로 한명이 놀기 때문.
+질문) .. 방문 노드가 비슷하다는게, 서로 실행 시간이 비슷하다는걸 뜻하지는 않을껄? 
+
+* 
+
 
 ##Apr 20th, 2016
 
