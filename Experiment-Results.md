@@ -39,6 +39,7 @@ GPU    | 503.1ms     | 155.3ms   | 123.8ms  | 133.3ms  | 159.9ms
 CPU(%) | 4%          | 14%       | 20%      |  18%     | 16%
 GPU(%) | 96%         | 86%       | 80%      |  82%     | 84%
 
+*NOTE : Since we use a single cuda thread blocks, GPU became the performance bottleneck in this evaluation. 
 
 #### Number of visited Nodes
 
