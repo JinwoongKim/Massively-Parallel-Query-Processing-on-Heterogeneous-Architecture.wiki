@@ -29,7 +29,7 @@ Async  | MPHR   |  Hybrid(128) | Hybrid(16) | Hybrid(8)| Hybrid(4)| Hybrid(2)
 -------|------- | -------------|------------|----------|----------|-------------
  X     | 246.6ms|   520.0ms    |  178.6ms   | 153.9ms  | 160.7ms  | 190.2ms
  O     |        |   484.3ms    |  128.3ms   | 95.0ms   | 85.6ms   | 92.7ms 
-       |        |   520.0ms    |     1.3x   |   1.6x   |   1.8x   | 2.0x
+ Speedup|       |   1.07x      |     1.3x   |   1.6x   |   1.8x   | 2.0x
 
 
 #### Number of visited Nodes
