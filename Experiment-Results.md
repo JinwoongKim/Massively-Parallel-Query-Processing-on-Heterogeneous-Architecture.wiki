@@ -25,10 +25,10 @@
 
 * () : Chunk size
 
-Async | MPHR  |  Hybrid(128) | Hybrid(16) | Hybrid(8)| Hybrid(4)| Hybrid(2)
-------|------ | -------------|------------|----------|----------|-------------
-   O  |       |   484.3ms    |  128.3ms   | 95.0ms   | 85.6ms   | 92.7ms
-   X  | 246.6ms |   520.0ms  |  178.6ms   | 153.9ms  | 160.7ms  | 190.2ms
+MPHR  | Async |  Hybrid(128) | Hybrid(16) | Hybrid(8)| Hybrid(4)| Hybrid(2)
+------|----- | -------------|------------|----------|----------|-------------
+246.6ms |  O   |   484.3ms    |  128.3ms   | 95.0ms   | 85.6ms   | 92.7ms
+     | X    |   520.0ms  |  178.6ms   | 153.9ms  | 160.7ms  | 190.2ms
 
 #### Number of visited Nodes
 
