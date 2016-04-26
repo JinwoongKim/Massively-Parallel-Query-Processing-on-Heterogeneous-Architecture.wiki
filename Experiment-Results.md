@@ -21,16 +21,21 @@
 * Number of Degrees : 128
  
 ### Performance Results
-#### Execution Time
-
+#### Execution Time by Chunk Size
 * (#), # is Chunk size
 
 Async  | MPHR   |  Hybrid(128) | Hybrid(16) | Hybrid(8)| Hybrid(4)| Hybrid(2)
 -------|------- | -------------|------------|----------|----------|-------------
  X     | 246.6ms|   520.0ms    |  178.6ms   | 153.9ms  | 160.7ms  | 190.2ms
  O     |        |   484.3ms    |  128.3ms   | 95.0ms   | 85.6ms   | 92.7ms 
- Speedup|       |   1.07x      |     1.3x   |   1.6x   |   1.8x   | 2.0x
+Speedup|        |   1.07x      |     1.3x   |   1.6x   |   1.8x   | 2.0x
 
+#### Execution Time (CPU/GPU)
+
+Device | MPHR   |  Hybrid(128) | Hybrid(16)  | Hybrid(8)  | Hybrid(4)   | Hybrid(2)
+-------|------- | -------------|-------------|------------|-------------|-------------
+CPU    |        |  16.9ms(4%)  | 23.3ms(14%) | 30.1ms(20%)| 27.4ms(18%) | 30.3ms (16%)
+GPU    |        |  503.1ms(96%)| 155.3ms(86%)| 123.8ms(80%)| 133.3ms(82%)| 159.9ms(84%)
 
 #### Number of visited Nodes
 
