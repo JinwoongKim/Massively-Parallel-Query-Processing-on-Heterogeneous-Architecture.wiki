@@ -43,7 +43,7 @@ GPU(%) | 96%         | 86%       | 80%      |  82%     | 84%
 
 #### Number of visited Nodes
 
-Device|   MPHR  |  Hybrid(128)  | Hybrid(6)  | Hybrid(8) | Hybrid(4) | Hybrid(2)
+Device|   MPHR  |  Hybrid(128)  | Hybrid(16)  | Hybrid(8) | Hybrid(4) | Hybrid(2)
 -----|--------- | --------------|------------|-----------|-----------|--------------
 CPU  | 0        |   18,641      |  35,814    | 45,850    | 73,930    |   153,713
 GPU  |  29,174  |  195,328      |  37,792    | 22,944    | 16,496    |    13,350
