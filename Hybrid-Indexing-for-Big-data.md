@@ -12,6 +12,10 @@ We prune out the on CPU and scan some small part..
  
 Imagine you have unlimited GPU memory space. 
 
+### Challenges..
+CUDA kernel launching overhead
+-launch kernel multiple times... but is's hided by aysn.
+
 
 ###Hybrid Indexing
 The main idea is that ...
