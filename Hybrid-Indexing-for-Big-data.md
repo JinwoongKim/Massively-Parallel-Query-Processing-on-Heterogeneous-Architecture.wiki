@@ -16,6 +16,8 @@ Imagine you have unlimited GPU memory space.
 CUDA kernel launching overhead
 -launch kernel multiple times... but is's hided by aysn.
 
+CPU Thread Launching Overhead
+About 1ms...
 
 ###Hybrid Indexing
 The main idea is that ...
