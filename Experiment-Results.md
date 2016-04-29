@@ -35,11 +35,12 @@ To compare the performance with Hybrid Indexing
 
 To compare the performance with Hybrid Indexing
 
-      1  |   2   |   4   |   8   |   16  |  32  |  64  | 128
- --------|-------|-------|-------|-------|------|------|-----
-  1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5 | 36.2 | 19.2
-
-
+ NodeType | Count    
+ ---------|--------
+ Root     | 11937
+ Others   | 238,592
+ Total    | 250,529
+ 
 
 #### Execution Time(ms) by various chunk Size and CPU/GPU threads
 *CPU Thread/CUDA Blocks 
