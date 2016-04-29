@@ -22,27 +22,33 @@
  
 ### Performance Results
 
-#### Performance Comparison 
+#### Performance Comparison with various CPU Thread/CUDA Thread Block 
 
-Measure the total query execution time 
+I measure the total query execution time(ms) with various CPU threads/CUDA thread blocks.
 
- Index Scheme  |    1  |   2   |   4   |   8   |   16  |  32  |  64  | 128
- -|------|-------|-------|-------|-------|------|------|-----
- MPHR | 1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5 | 36.2 | 19.2
- Hybrid(C: 8) | 1160.3 | 699.0 | 428.2 | 410.7 | 609.0 | 610.9 | 728.8 | 676.5
+ Index Scheme  |    1   |   2   |   4   |   8   |   16  |  32   |  64   | 128
+ --------------|--------|-------|-------|-------|-------|-------|-------|-----
+ MPHR          | 1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5  | 36.2  | 19.2
+ Hybrid(C: 8)  | 1160.3 | 699.0 | 428.2 | 410.7 | 609.0 | 610.9 | 728.8 | 676.5
 
-CPU : 131730
-GPU : 237872
 
-#### MPHR Visited Node by various CUDA Thread Blocks
+#### Visited Node
 
-To compare the performance with Hybrid Indexing
+Table 1. MPHR
 
  NodeType | Count    
  ---------|--------
  Root     | 11937
  Others   | 238,592
  Total    | 250,529
+
+Table 2. Hybrid 
+
+ Device  | Count    
+ --------|--------
+ CPU     | 131,730
+ GPU     | 237,872
+ Total   | 369,602
  
 
 #### Execution Time(ms) by various chunk Size and CPU/GPU threads
