@@ -40,8 +40,10 @@ ChunkSize | 1/128*   |  2/64    | 4/32     | 8/16     | 16/8
  1024     | 141.7    |  110.6   |   84.3   |   84.5   |  148.5
 
 #### CPU Execution Time(ms) by various chunk Size
-*CPU Threads
+
 Measured how much time was spent on the internal node traversal
+
+*CPU Threads
 
 ChunkSize |   1*     |  2      |   4     |   8    |  16
 ----------|---------| --------|---------|--------|--------
