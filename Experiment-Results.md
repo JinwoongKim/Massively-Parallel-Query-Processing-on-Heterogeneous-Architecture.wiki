@@ -22,14 +22,17 @@
  
 ### Performance Results
 
-#### MPHR Execution Time(ms) by various CUDA Thread Blocks
+#### Performance Comparison 
 
-To compare the performance with Hybrid Indexing
+Measure the total query execution time 
 
-      1  |   2   |   4   |   8   |   16  |  32  |  64  | 128
- --------|-------|-------|-------|-------|------|------|-----
-  1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5 | 36.2 | 19.2
+ Index Scheme  |    1  |   2   |   4   |   8   |   16  |  32  |  64  | 128
+ -|------|-------|-------|-------|-------|------|------|-----
+ MPHR | 1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5 | 36.2 | 19.2
+ Hybrid(C: 8) | 1160.3 | 699.0 | 428.2 | 410.7 | 609.0 | 610.9 | 728.8 | 676.5
 
+CPU : 131730
+GPU : 237872
 
 #### MPHR Visited Node by various CUDA Thread Blocks
 
