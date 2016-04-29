@@ -21,7 +21,7 @@
 * Number of Degrees : 128
  
 ### Performance Results
-#### Execution Time(ms) by Chunk Size and various threads
+#### Execution Time(ms) by various chunk Size and CPU/GPU threads
 *CPU Thread/CUDA Blocks 
 
 ChunkSize | 1/128*   |  2/64    | 4/32     | 8/16     | 16/8
@@ -38,6 +38,25 @@ ChunkSize | 1/128*   |  2/64    | 4/32     | 8/16     | 16/8
   512     | 140.9    |   93.4   |   79.4   |   71.9   |   98.5
   768     | 134.1    |  102.3   |   81.3   |   68.9   |  132.0
  1024     | 141.7    |  110.6   |   84.3   |   84.5   |  148.5
+
+#### Execution Time(ms) by various chunk Size and CPU/GPU threads without GPU kernel
+*CPU Thread/CUDA Blocks 
+
+ChunkSize | 1/128*   |  2/64    | 4/32     | 8/16     | 16/8
+----------|----------| ---------|----------|----------|--------
+1 | 547.7	308.9	170.7	84.9	82.2
+2 | 416.1	199.5	102.4	62.2	46.9
+4 | 216.6	154.3	72	46.5	44.3
+8 | 205.7	124.2	43.9	33.8	32.6
+16 | 93.6	94	36.5	29.1	30
+32 | 146.2	80.1	36	30.5	25.7
+1 | 129	71.1	27.7	24.8	27.2
+1 | 112.4	63	24.5	26	25.6
+1 | 104.7	65	22.3	21.6	27.4
+1 | 98.7	54.5	21.6	25.9	27.3
+1 | 112.8	59.3	24.5	24	26
+1 | 96.4	54.3	41.4	26.1	25.2
+
 
 
 #### Jump count by chunk size
