@@ -13,8 +13,7 @@
 
 * QuerySet : ` /home/jwkim/dataFiles/query/synthetic/synthetic_dim_query.3.bin.0.01s` _(NOTE : uniform distribution .)_
 
-
-* Number of (CUDA) Blocks : 128 
+* Number of (CUDA) Blocks : 128 _(NOTE : Can be changed in the some evaluations)_
 
 * Number of (CUDA) threads : 128
 
@@ -22,33 +21,28 @@
  
 ### Performance Results
 
-#### Performance Comparison with various CPU Thread/CUDA Thread Block 
+#### Scalability
 
 I measure the total query execution time(ms) with various CPU threads/CUDA thread blocks.
 
-               |    1   |   2   |   4   |   8   |   16  |  32   |  64   | 128
- --------------|--------|-------|-------|-------|-------|-------|-------|-----
- MPHR          | 1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5  | 36.2  | 19.2
- Hybrid(C: 8)  | 1160.3 | 699.0 | 428.2 | 410.7 | 609.0 | 610.9 | 728.8 | 676.5
+*Number of CUDA blocks for MPHR, Number of CPU threads and number of CUDA blocks for Hybrid Indexing, for example, 128 means 128 CPU threads and 128 CUDA blocks were used for that evaluation. In order to process a query, 1 CPU thread and 1 CUDA block were used.
+ 
+              |   1*   |   2   |   4   |   8   |   16  |  32   |  64   | 128
+--------------|--------|-------|-------|-------|-------|-------|-------|-----
+MPHR          | 1789.5 | 967.1 | 509.0 | 263.6 | 135.9 | 70.5  | 36.2  | 19.2
+Hybrid(C: 8)  | 1160.3 | 699.0 | 428.2 | 410.7 | 609.0 | 610.9 | 728.8 | 676.5
 
 
 #### Visited Node
 
-Table 1. MPHR
+Table 1. MPHR                      Table 2. Hybrid(C: 8) 
 
- NodeType | Count    
- ---------|--------
- Root     | 11937
- Others   | 238,592
- Total    | 250,529
 
-Table 2. Hybrid 
-
- Device  | Count    
- --------|--------
- CPU     | 131,730
- GPU     | 237,872
- Total   | 369,602
+ MPHR| NodeType| Count   | Hybrid(C: 8)  | Device | Count    
+ ----|---------|---------|---------------|--------|--------
+     |Root     | 11,937  |               |  CPU   | 131,730
+     |Others   | 238,592 |               |  GPU   | 237,872
+     |Total    | 250,529 |               | Total  | 369,602
  
 
 #### Execution Time(ms) by various chunk Size and CPU/GPU threads
@@ -200,11 +194,9 @@ CPU+GPU  |  29,174  |  213,969  |  73,606    | 68,794    | 90,426    |   167,063
 
 
 #### Findings
-* Async로 인한 성능 향상이 거의 2배까지 된다. 
-그런데 chunk size가 128일때보다 chunk size가 16일때 성능 향상이 더 많은데 그 이유는, chunk size가 128일때는 CPU 방문 노드와, GPU 방문 노드 수 차이가 많이나서 상대적으로 한명이 놀기 때문.
-질문) .. 방문 노드가 비슷하다는게, 서로 실행 시간이 비슷하다는걸 뜻하지는 않을껄? 
-
-* MPHR이 29,174개의 노드를 방문할때에 Hybrid(16)은 37,792의 노드를 방문함에도 수행속도가 155.3ms로 MPHR의 수행속도(246.6ms)보다 빨랐다 이는 계속해서 연속된 메모리만을 읽었기 때문인 것 같다.
+* It seems Async optimization tech improves the performance up to double.
+ 
+* MPHR이 29,174개의 노드를 방문할때에 Hybrid(16)은 37,792의 노드를 방문함에도 수행속도가 155.3ms로 MPHR의 수행속도(246.6ms)보다 빨랐다 이는 계속해서 연속된 메모리만을 읽었으며 또한 MPHR은 parallel reduction or choose left most overlapping child node등의 작업을 해야 되기 때문.
 
 
 ##Apr 20th, 2016
