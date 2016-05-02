@@ -12,9 +12,21 @@ We prune out the on CPU and scan some small part..
  
 Imagine you have unlimited GPU memory space. 
 
+Internal nodes 탐색은 CPU가 적합 because of back tracking, dead space problem, cache hit, and bottom-up construction may result result in large overlap in root node.
+
+GPU는 brute force scanning에 "매우" 적합
+
+각 자 자신에게 어울리는 job을 주자 take fully advantage of both CPU and the GPU...
+
+
 ### Challenges..
 CUDA kernel launching overhead
 -launch kernel multiple times... but is's hided by aysn.
+
+GPU의 3대 난제
+thread work imbalance
+irregular memory access
+limited memory size
 
 CPU Thread Launching Overhead
 About 1ms...
