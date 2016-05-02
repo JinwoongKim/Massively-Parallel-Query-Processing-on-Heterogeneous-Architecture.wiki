@@ -52,7 +52,7 @@ Table 2. Hybrid
  
 
 #### Execution Time(ms) by various chunk Size and CPU/GPU threads
-*CPU Thread/CUDA Blocks 
+*Number of CPU Thread/CUDA Blocks 
 
 ChunkSize | 1/128*   |  2/64    | 4/32     | 8/16     | 16/8
 ----------|----------| ---------|----------|----------|--------
@@ -90,7 +90,7 @@ CPU+GPU |936,203|600,984|436,952|369,602|387,394|446,402|551,726|773,969|1,085,5
 
 Measured how much time was spent on the internal node traversal
 
-*CPU Threads
+*Number of CPU Threads
 
 ChunkSize |   1*       |  2         |   4       |   8       |  16
 ----------|------------| -----------|-----------|-----------|--------
