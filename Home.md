@@ -3,6 +3,7 @@
 * large scale data set, over 100m
  * allocate memory in advance
  * copy the nodes as much as we need
+* Solve throughput problem
 
 ###About this project
 
