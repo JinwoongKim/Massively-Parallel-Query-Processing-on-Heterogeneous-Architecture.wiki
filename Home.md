@@ -1,6 +1,8 @@
 ###TODO
 * Generate various query sets(uniform, zipf, etc)
 * large scale data set, over 100m
+ * allocate memory in advance
+ * copy the nodes as much as we need
 
 ###About this project
 
