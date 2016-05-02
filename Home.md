@@ -1,3 +1,7 @@
+###TODO
+* Generate various query sets(uniform, zipf, etc)
+* large scale data set, over 100m
+
 ###About this project
 
 This is the project for indexing a large scale multi-dimensional datasets
