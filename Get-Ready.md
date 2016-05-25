@@ -14,3 +14,8 @@ sm_35	        | + Dynamic parallelism support
 sm_50, sm_52, and sm_53	| + Maxwell support
 
 Read more in [Nvidia](http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#ixzz3vBhCLQwJ)
+
+
+##Threading Building Blocks (TBB) Library
+TBB library is need for parallel CPU Sorting
+download(https://www.threadingbuildingblocks.org)
