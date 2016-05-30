@@ -19,3 +19,6 @@ Read more in [Nvidia](http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/inde
 ##Threading Building Blocks (TBB) Library
 TBB library is need for parallel CPU Sorting
 download(https://www.threadingbuildingblocks.org)
+
+##NVVP
+Sometimes, you need to use NVVP to profile this project, for that, please disable DumpingFunction(DumpToFile, DumpFromFile) since it clashes with NVVP for some reasons.
