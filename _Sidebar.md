@@ -1,6 +1,8 @@
 ### Introduction(Development Notes)
 * [Get Ready](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Get-Ready)
 
+* [How to run?](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/how-to-run)
+
 * [Design Issues](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Design-Issues)
 
 ### Indexing Scheme
