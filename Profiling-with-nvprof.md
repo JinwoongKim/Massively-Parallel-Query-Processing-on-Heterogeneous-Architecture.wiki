@@ -6,7 +6,7 @@ Basically, Nvprof is the command-line profiling tool which is developed by [Nvid
 ### Useful Options
 `--profile-from-start off` option enables you to profile your program from `cudaProfilerStart();` to `cudaProfilerStop();`. That is, you can specify the scope to profile.
 
+### Cautions!!
+You don't need to put `-g` option into Makefile but you need to **REMOVE** `-default-stream per-thread` from Makefile and disabled `DumpToFile/DumpFromFile` function to run metric/event collectors.
 
-### Cautions!
-Please disabled `DumpToFile/DumpFromFile` function and comment out `-default-stream per-thread` from Makefile to collect metrics and events for this project
-
+### Example&log
