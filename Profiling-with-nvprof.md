@@ -8,6 +8,7 @@ Basically, Nvprof is the command-line profiling tool which is developed by [Nvid
 
 ### Cautions!!
 You don't need to put `-g` option into Makefile but you need to **REMOVE** `-default-stream per-thread` from Makefile to run metric/event collectors.
+
 Also - please disabled `DumpToFile/DumpFromFile` function for nvvp.
 
 ### Example&log
