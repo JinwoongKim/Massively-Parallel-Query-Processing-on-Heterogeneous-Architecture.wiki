@@ -11,6 +11,8 @@
 
 ### Performance Evaluation
 * [DataSet](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/DataSet)
+* [Profile](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/Profiling-with-nvprof)
+
 
  * [Real](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/dataset-real)
  * [Synthetic](https://github.com/JinwoongKim/Multi-dimensional-indexing-on-the-GPU/wiki/dataset-synthetic)
